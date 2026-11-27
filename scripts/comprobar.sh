@@ -23,3 +23,4 @@ if grep -F 'href="estilos.css"' sitio/index.html; then
 else
 	echo "No se ha encontrado la referencia al estilo.css"
 	exit 1
+fi
