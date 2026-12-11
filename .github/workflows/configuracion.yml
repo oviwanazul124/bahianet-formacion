@@ -1,0 +1,13 @@
+name: Configuracion de BahiaNet
+on: workflow_dispatch
+permissions: {}
+
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Comprobar que existen los dos valores
+        env:
+          URL: ${{ vars.URL_FORMACION }}
+          TOKEN: ${{ secrets.TOKEN_FORMACION }}
+        run: test -n "$URL" && test -n "$TOKEN"
