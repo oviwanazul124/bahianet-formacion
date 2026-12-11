@@ -21,7 +21,7 @@ jobs:
           path: sitio/
   publicar:
     needs: validar
-    if: github.event_name == 'push'
+#    if: github.event_name == 'push'
     runs-on: ubuntu-latest
     permissions:
       pages: write
